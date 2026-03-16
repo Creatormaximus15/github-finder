@@ -1,0 +1,157 @@
+/* Reset some default browser styles */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+:root{
+    --bg:#ffffff;
+    --text:#111827;
+    --card:#f3f4f6;
+    --input:#ffffff;
+}
+
+body.dark{
+    --bg:#0f172a;
+    --text:#ffffff;
+    --card:#1e293b;
+    --input:#334155;
+}
+/* Page background */
+body{
+    background:var(--bg);
+    color:var(--text);
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    min-height:100vh;
+    padding:40px;
+}
+
+/* Main container */
+.main-container{
+    width:500px;
+}
+
+/* Title */
+h1{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+/* Search section */
+.search-section{
+    display:flex;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+/* Input box */
+#username-input{
+    flex:1;
+    padding:10px;
+    border:none;
+    border-radius:6px;
+    outline:none;
+    background:var(--input);
+    color:var(--text);
+}
+#username-input::placeholder{
+    color:gray;
+}
+/* Search button */
+#search-btn{
+    padding:10px 16px;
+    border:none;
+    background:#3b82f6;
+    color:rgb(34, 21, 21);
+    border-radius:6px;
+    cursor:pointer;
+}
+
+#search-btn:hover{
+    background:#2563eb;
+}
+
+/* Loading + error */
+#loading{
+    text-align:center;
+    margin-bottom:10px;
+}
+
+#error{
+    background:#ef4444;
+    padding:10px;
+    border-radius:6px;
+    text-align:center;
+    margin-bottom:15px;
+}
+
+/* Hide elements */
+.hidden{
+    display:none;
+}
+
+/* Profile card */
+.profile{
+    background:#1e293b;
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:20px;
+    text-align:center;
+    background:#1e293b;
+}
+
+/* Avatar */
+#avatar{
+    width:100px;
+    border-radius:50%;
+    margin-bottom:10px;
+}
+
+/* Bio */
+#bio{
+    margin:10px 0;
+}
+
+/* Repo list */
+.repos{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+/* Individual repo card */
+.repo{
+    background:#1e293b;
+    padding:15px;
+    border-radius:8px;
+    background:var(--card);
+}
+
+.repo a{
+    color:#60a5fa;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.repo a:hover{
+    text-decoration:underline;
+}
+#theme-toggle{
+    margin-bottom:20px;
+    padding:8px 12px;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+.profile a{
+    color:#3b82f6;
+    font-weight:bold;
+    text-decoration:none;
+}
+
+.profile a:hover{
+    text-decoration:underline;
+}
